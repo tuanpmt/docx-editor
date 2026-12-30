@@ -1,5 +1,11 @@
 # @docx-editor.dev/vue
 
+## 2.47.1
+
+### Patch Changes
+
+- Updated dependencies: @docx-editor.dev/i18n@2.47.1
+
 ## 2.47.0
 
 ### Patch Changes

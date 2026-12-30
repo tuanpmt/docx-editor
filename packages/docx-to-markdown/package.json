@@ -1,6 +1,6 @@
 {
   "name": "@docx-editor.dev/docx-to-markdown",
-  "version": "2.47.0",
+  "version": "2.47.1",
   "private": false,
   "publishConfig": {
     "access": "public"
@@ -50,7 +50,7 @@
     "@docx-editor.dev/core": "~2.47.0"
   },
   "dependencies": {
-    "@docx-editor.dev/fonts": "~2.47.0",
+    "@docx-editor.dev/fonts": "~2.47.1",
     "fflate": "^0.8.4"
   },
   "devDependencies": {
